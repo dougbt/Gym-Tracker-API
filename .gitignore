@@ -31,4 +31,6 @@ build/
 
 ### VS Code ###
 .vscode/
-/src/main/resources/.env
+/.env
+/AGENTS.md
+/docs/architecture/persistence-strategy.md

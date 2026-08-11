@@ -3,6 +3,6 @@ spring:
     name: gym-tracker-api
 
   datasource:
-    url: ${DB_URL}
-    username: ${DB_USERNAME}
-    password: ${DB_PASSWORD}
+    url: jdbc:postgresql://localhost:${POSTGRES_PORT:5432}/${POSTGRES_DB:gym_tracker}
+    username: ${POSTGRES_USER:gym_tracker}
+    password: ${POSTGRES_PASSWORD}
